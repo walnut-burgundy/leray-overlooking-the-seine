@@ -3,7 +3,7 @@ name: Leray exact-flow independent acceptance
 on:
   pull_request:
   push:
-    branches: [main, work/leray-exact-01]
+    branches: [leray-overlooking-the-seine, work/leray-exact-01]
   workflow_dispatch:
 
 permissions:
